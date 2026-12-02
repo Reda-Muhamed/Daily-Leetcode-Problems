@@ -4,51 +4,50 @@ import java.util.List;
 
 class Solution {
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        
-        int n = s.length();
+        // creating a graph
         List<List<Integer>> graph = new ArrayList<>();
-        for (int i=0;i<n;i++) {
-            graph.add(new ArrayList<Integer>());
+        int length = s.length();
+        for (int i =0; i < length; i++){
+            graph.add(new ArrayList<>());
+        }
+        for (List<Integer> pair : pairs) {
+            int n1 = pair.get(0);
+            int n2 = pair.get(1);
+            graph.get(n1).add(n2);
+            graph.get(n2).add(n1);
         }
 
-        for (List<Integer> pair: pairs) {
-            int a = pair.get(0);
-            int b = pair.get(1);
-            graph.get(a).add(b);
-            graph.get(b).add(a);
-        }
-        boolean[] visited = new boolean[n];
-        char[] result = s.toCharArray();
-        for (int i = 0;i<n; i++){
-            if(!visited[i]) {
-                List<Integer> component = new ArrayList<Integer>() ;
-                
-                dfs(i, graph, visited, component);
+        boolean[] visited = new boolean[length];
+        char[] res = new char[length];
+        for (int node = 0; node<length; node++){
+            if(!visited[node]){
+                List<Integer>component = new ArrayList<>();
+                dfs(node, graph, visited, component);
 
-                List<Character> chars = new ArrayList<>();
-                for (int idx : component) {
-                    chars.add(s.charAt(idx));
-                }
+                // wanna sort the component letters
                 Collections.sort(component);
-                Collections.sort(chars);
-                for (int k = 0; k < component.size(); k++) {
-                    result[component.get(k)] = chars.get(k);
+                List<Character> temp = new ArrayList<>();
+                for (int j = 0; j < component.size(); j++) {
+                    temp.add(s.charAt(component.get(j)));
+                }
+                Collections.sort(temp);
+                for (int j = 0; j<component.size();j++) {
+                    res[component.get(j)] = temp.get(j);
                 }
             }
         }
-        return new String(result);
+        return String.copyValueOf(res);
+
         
-    
     }
 
-    private void dfs(int node, List<List<Integer>> graph, boolean[] visited, List<Integer> component) {
+    private void dfs(int node, List<List<Integer>> graph, boolean[] visited, List<Integer>component) {
         visited[node] = true;
         component.add(node);
         for (int neighbor : graph.get(node)) {
-            if (!visited[neighbor]) {
+            if(!visited[neighbor]) {
                 dfs(neighbor, graph, visited, component);
             }
         }
-        
     }
 }
