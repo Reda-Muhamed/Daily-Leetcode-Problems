@@ -1,19 +1,17 @@
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
-import java.util.stream.Collectors;
+import java.util.HashMap;
+import java.util.Map;
 
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        List<Integer> list = new ArrayList<>();
-        list = Arrays.stream(nums).boxed().collect(Collectors.toList());
-        for (int i = 0; i < nums.length; i++) {
-            int complement = target - nums[i];
-            if (list.contains(complement) && list.indexOf(complement) != i) {
-                return new int[] {i, list.indexOf(complement)};
+        int n = nums.length;
+        Map<Integer, Integer> map = new HashMap<>();
+        for (int i = 0; i < n; i++) {
+            if (map.containsKey(target - nums[i])) {
+                return new int[] {i, map.get(target - nums[i])};
             }
+            map.put(nums[i], i);
         }
-        return new int[] {-1, -1};
+        return new int[]{-1, -1};
+
     }
-    
-}
+} 
