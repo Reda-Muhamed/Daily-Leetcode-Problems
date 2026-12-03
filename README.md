@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0322-coin-change) |
 | [0787-sliding-puzzle](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0787-sliding-puzzle) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [1382-balance-a-binary-search-tree](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [2201-valid-arrangement-of-pairs](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/2201-valid-arrangement-of-pairs) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Divide and Conquer
@@ -452,4 +455,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
