@@ -13,29 +13,18 @@ class Solution {
         chart = t.toCharArray();
         if (lens != lent)
             return false;
-        Map<Character, Integer> mp = new HashMap<>();
-        for (int i = 0; i < lens; i++) {
-            Integer temp = mp.get(chars[i]);
-            if (temp == null) {
-                mp.put(chars[i], 1);
-            } else {
-                mp.put(chars[i], mp.get(chars[i])+1);
-            }
+        int[] count0fLetters = new int[26];
+        for (char c:chars){
+            count0fLetters[c - 'a']++;
         }
-        for (int i =0;i<lens;i++){
-            Integer temp = mp.get(chart[i]) ;
-            if(temp == null)
-                return false;
-                mp.put(chart[i], temp - 1);
-        }
+        for(char c:chart) {
+            count0fLetters[c-'a']--;
 
-        Set<Character> keys = mp.keySet();
-        for(Character key:keys) {
-            if(mp.get(key) != 0) {
+        }
+        for (int c: count0fLetters) {
+            if (c!=0)
                 return false;
-            }
         }
         return true;
-
     }
 }
