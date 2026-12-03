@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0874-walking-robot-simulation](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0874-walking-robot-simulation) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0344-reverse-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1350-remove-sub-folders-from-the-filesystem) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0759-set-intersection-size-at-least-two](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0759-set-intersection-size-at-least-two) |
 | [1200-minimum-absolute-difference](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1200-minimum-absolute-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
