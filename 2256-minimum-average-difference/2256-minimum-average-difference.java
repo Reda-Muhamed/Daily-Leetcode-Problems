@@ -1,32 +1,29 @@
-import java.util.Arrays;
-
 class Solution {
     public int minimumAverageDifference(int[] nums) {
-        int res = Integer.MAX_VALUE;
-        int index = -1;
-        int len = nums.length;
-        long sumNext = Arrays.stream(nums).mapToLong(i -> i).sum();;
-        int numberOfNextElements = len;
-        int numberOfBeforeElements = 0;
-        long sumBefore = 0L;
+        int n = nums.length;
 
-        // len = 2 ـــــــــــ i = 0 , 1
+        long total = 0;
+        for (int num : nums) {
+            total += num;
+        }
 
-        for (int i = 0; i < len; i++) {
-            sumBefore += nums[i];
-            sumNext -= nums[i];
-            numberOfBeforeElements++;
-            numberOfNextElements--;
-            if (numberOfNextElements != 0) {
-                if (res > Math.abs((sumBefore / numberOfBeforeElements) - (sumNext / numberOfNextElements))) {
-                    res = (int) Math.abs((sumBefore / numberOfBeforeElements) - (sumNext / numberOfNextElements));
-                    index = i;
-                }
-            } else if (res > (sumBefore / numberOfBeforeElements)) {
-                res = (int) (sumBefore / numberOfBeforeElements);
-                index = i;
+        long leftSum = 0;
+        long minDiff = Long.MAX_VALUE;
+        int answer = 0;
+
+        for (int i = 0; i < n; i++) {
+            leftSum += nums[i];
+            total -= nums[i];
+
+            long leftAvg = leftSum / (i + 1);
+            long rightAvg = (i == n - 1) ? 0 : total / (n - i - 1);
+            long diff = Math.abs(leftAvg - rightAvg);
+
+            if (diff < minDiff) {
+                minDiff = diff;
+                answer = i;
             }
         }
-        return index;
+        return answer;
     }
 }
