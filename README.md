@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0322-coin-change) |
+| [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [0643-maximum-average-subarray-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [1679-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1679-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [0759-set-intersection-size-at-least-two](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0759-set-intersection-size-at-least-two) |
 | [1382-balance-a-binary-search-tree](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [0759-set-intersection-size-at-least-two](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0759-set-intersection-size-at-least-two) |
 | [1200-minimum-absolute-difference](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1200-minimum-absolute-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
@@ -488,4 +492,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
