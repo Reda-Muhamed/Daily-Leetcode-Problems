@@ -11,6 +11,6 @@ class Solution {
             original /= 10;
         }
 
-        return x == reverse ? true : false;
+        return x == reverse ;
     }
 }
