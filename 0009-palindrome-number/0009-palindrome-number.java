@@ -4,9 +4,9 @@ class Solution {
             return false;
         int original = x;
         int reverse = 0;
-        int t = 0;
+        
         while (original > 0) {
-            t = original % 10;
+            int t = original % 10;
             reverse = reverse * 10 + t;
             original /= 10;
         }
