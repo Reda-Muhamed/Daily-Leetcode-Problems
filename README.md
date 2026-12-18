@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3379-transformed-array](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3379-transformed-array) |
 | [3453-separate-squares-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3453-separate-squares-i) |
 | [3454-separate-squares-ii](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3454-separate-squares-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3522-find-the-power-of-k-size-subarrays-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3522-find-the-power-of-k-size-subarrays-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3637-trionic-array-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3637-trionic-array-i) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-running-sum-of-1d-array](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1603-running-sum-of-1d-array) |
 | [1895-largest-magic-square](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1895-largest-magic-square) |
 | [2256-minimum-average-difference](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3643-zero-array-transformation-ii](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3643-zero-array-transformation-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3719-longest-balanced-subarray-i) |
 | [3903-smallest-stable-index-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3903-smallest-stable-index-i) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0322-coin-change) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
@@ -511,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/0455-assign-cookies) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Reda-Muhamed/Daily-Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
